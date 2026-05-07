@@ -1,0 +1,23 @@
+{
+  "Database": {
+    "URL": "mongodb://localhost:27017/customer-segmentation",
+    "Debug": true,
+    "dbName": "customer-segmentation",
+    "SSL_CERT": "",
+    "Type": "Normal",
+    "dcDisableHooks": false
+  },
+  "SecureAccess": {
+    "whitelistDomains": [],
+    "enable": false
+  },
+  "App": {
+    "PORT": 4000,
+   
+    "SiteName": "CustomerSegmentation",
+    "SiteSortName": "CustomerSegmentation",
+    "ApiHost": "http://localhost:4000",
+    "ApiBasePath": "/",
+    "ApiHostProtocol": "http"
+  }
+}
